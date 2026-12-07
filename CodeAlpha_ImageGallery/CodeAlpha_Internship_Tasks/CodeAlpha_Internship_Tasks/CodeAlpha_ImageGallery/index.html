@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery | CodeAlpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">Frame<span>Flow</span></a>
+    <p>Explore moments, one frame at a time.</p>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <p class="eyebrow">CURATED COLLECTION</p>
+      <h1>Visual Stories</h1>
+      <p class="subtitle">A responsive image gallery with filters and a full-screen viewer.</p>
+    </section>
+
+    <nav class="filters" aria-label="Filter images">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+    </nav>
+
+    <section class="gallery" id="gallery" aria-label="Image gallery">
+      <button class="gallery-card" data-category="nature" data-index="0" aria-label="Open misty mountain image">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Misty mountain peaks">
+        <span class="image-caption">Mountain Calm <small>Nature</small></span>
+      </button>
+      <button class="gallery-card" data-category="architecture" data-index="1" aria-label="Open modern building image">
+        <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=85" alt="Modern white architecture">
+        <span class="image-caption">Clean Lines <small>Architecture</small></span>
+      </button>
+      <button class="gallery-card" data-category="travel" data-index="2" aria-label="Open coastal village image">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Colorful coastal village">
+        <span class="image-caption">Coastal Escape <small>Travel</small></span>
+      </button>
+      <button class="gallery-card" data-category="nature" data-index="3" aria-label="Open forest image">
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=900&q=85" alt="Sunlight through a green forest">
+        <span class="image-caption">Into the Woods <small>Nature</small></span>
+      </button>
+      <button class="gallery-card" data-category="travel" data-index="4" aria-label="Open desert image">
+        <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=85" alt="Golden desert dunes">
+        <span class="image-caption">Golden Dunes <small>Travel</small></span>
+      </button>
+      <button class="gallery-card" data-category="architecture" data-index="5" aria-label="Open city architecture image">
+        <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=900&q=85" alt="Contemporary city building">
+        <span class="image-caption">Urban Form <small>Architecture</small></span>
+      </button>
+      <button class="gallery-card" data-category="nature" data-index="6" aria-label="Open lake image">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Mountain lake reflecting the sky">
+        <span class="image-caption">Still Waters <small>Nature</small></span>
+      </button>
+      <button class="gallery-card" data-category="travel" data-index="7" aria-label="Open mountain road image">
+        <img src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=900&q=85" alt="Winding road through mountains">
+        <span class="image-caption">The Long Way <small>Travel</small></span>
+      </button>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog" aria-label="Image viewer" aria-hidden="true">
+    <button class="close" id="closeBtn" aria-label="Close viewer">&times;</button>
+    <button class="lightbox-nav prev" id="prevBtn" aria-label="Previous image">&#10094;</button>
+    <figure>
+      <img id="lightboxImage" src="" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="nextBtn" aria-label="Next image">&#10095;</button>
+  </div>
+
+  <footer>Made with HTML, CSS &amp; JavaScript · CodeAlpha Internship Project</footer>
+  <script src="script.js"></script>
+</body>
+</html>
